@@ -274,8 +274,8 @@
 		</typeSQL>
 		<parameters>
 			<parameter name="Дата" type="Дата" value="0001-01-01T00:00:00"/>
-			<parameter name="Склад" type="CatalogRef.Склады" value="00000000-0000-0000-0000-000000000000"/>
-			<parameter name="Ссылка" type="DocumentRef.ОказаниеУслуг" value="00000000-0000-0000-0000-000000000000"/>
+			<parameter name="Склад" type="CatalogRef.Склады" value="62efdc52-206d-11f1-8c84-04ecd860ed8d"/>
+			<parameter name="Ссылка" type="DocumentRef.ОказаниеУслуг" value="b4fc6ac5-207c-11f1-8c84-04ecd860ed8d"/>
 		</parameters>
 	</query>
 </querylist>
